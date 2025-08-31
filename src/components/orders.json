@@ -1,0 +1,22 @@
+[
+{"order_id":1,"product_name":"Non-Stick Crepe Pan","quantity":76,"unit_price":602.93,"total_price":45822.68,"order_date":"3/18/2021","customer_id":1},
+{"order_id":2,"product_name":"Cinnamon Raisin Bread","quantity":86,"unit_price":979.7,"total_price":84254.2,"order_date":"8/9/2021","customer_id":2},
+{"order_id":3,"product_name":"Oven-Baked Sweet Potato Fries","quantity":94,"unit_price":395.81,"total_price":37206.14,"order_date":"8/24/2021","customer_id":3},
+{"order_id":4,"product_name":"Camping Tent","quantity":41,"unit_price":870.67,"total_price":35697.47,"order_date":"12/13/2021","customer_id":4},
+{"order_id":5,"product_name":"Adjustable Laptop Desk","quantity":12,"unit_price":220.99,"total_price":2651.88,"order_date":"12/31/2021","customer_id":5},
+{"order_id":6,"product_name":"Italian Breadsticks","quantity":63,"unit_price":435.88,"total_price":27460.44,"order_date":"3/14/2020","customer_id":6},
+{"order_id":7,"product_name":"Smart Wi-Fi Light Bulbs","quantity":4,"unit_price":194.61,"total_price":778.44,"order_date":"6/16/2021","customer_id":7},
+{"order_id":8,"product_name":"Frozen Hash Browns","quantity":99,"unit_price":337.85,"total_price":33447.15,"order_date":"2/8/2020","customer_id":8},
+{"order_id":9,"product_name":"Organic Blueberries","quantity":99,"unit_price":449.86,"total_price":44536.14,"order_date":"1/9/2021","customer_id":9},
+{"order_id":10,"product_name":"Travel Mug with Leak-Proof Lid","quantity":76,"unit_price":975.43,"total_price":74132.68,"order_date":"8/1/2020","customer_id":10},
+{"order_id":11,"product_name":"Classic Caesar Dressing","quantity":71,"unit_price":881.39,"total_price":62578.69,"order_date":"11/27/2021","customer_id":11},
+{"order_id":12,"product_name":"Window Bird Feeder with Suction Cups","quantity":33,"unit_price":825.52,"total_price":27242.16,"order_date":"6/16/2022","customer_id":12},
+{"order_id":13,"product_name":"Cauliflower Rice Stir-Fry","quantity":73,"unit_price":988.96,"total_price":72194.08,"order_date":"9/17/2022","customer_id":13},
+{"order_id":14,"product_name":"Wall-Mounted Spice Rack","quantity":9,"unit_price":885.06,"total_price":7965.54,"order_date":"11/29/2021","customer_id":14},
+{"order_id":15,"product_name":"Truffle Parmesan Fries","quantity":76,"unit_price":852.93,"total_price":64822.68,"order_date":"5/16/2021","customer_id":15},
+{"order_id":16,"product_name":"Set of Herb Garden Markers","quantity":35,"unit_price":518.24,"total_price":18138.4,"order_date":"12/22/2022","customer_id":16},
+{"order_id":17,"product_name":"Indian Curry Sauce","quantity":80,"unit_price":703.93,"total_price":56314.4,"order_date":"9/12/2022","customer_id":17},
+{"order_id":18,"product_name":"Balsamic Vinaigrette","quantity":82,"unit_price":142.92,"total_price":11719.44,"order_date":"1/29/2021","customer_id":18},
+{"order_id":19,"product_name":"Portable Camping Stove","quantity":37,"unit_price":535.61,"total_price":19817.57,"order_date":"9/25/2020","customer_id":19},
+{"order_id":20,"product_name":"Spaghetti Sauce","quantity":38,"unit_price":852.76,"total_price":32404.88,"order_date":"11/24/2021","customer_id":20}
+]
